@@ -70,3 +70,55 @@ Expected payment mismatch amount: INR 500.
 
 Synthetic test results must not be represented
 as actual production dataset results.
+
+## 7. Automated Importer
+
+Script: src/import_ecommerce_data.py
+
+Features:
+
+- CSV ingestion into six relational tables.
+- Transactional loading.
+- Rollback on import failure.
+- Customer and product reference validation.
+- Source order reference mapping.
+- Duplicate-safe primary key upserts.
+- Preservation of unmatched payment and delivery references.
+- Separate test and production execution modes.
+- Protection against production loading from the fixture directory.
+- Concurrent importer protection using a database advisory lock.
+
+## 8. Import Execution
+
+    python src/import_ecommerce_data.py --mode test
+
+## 9. Initial Synthetic Import Results
+
+| Table | Records |
+|---|---:|
+| Customers | 3 |
+| Products | 3 |
+| Orders | 5 |
+| Order Items | 5 |
+| Payments | 5 |
+| Deliveries | 3 |
+| Total | 24 |
+
+Production database records: 0.
+
+## 10. Import Evidence
+
+- [Automated Import](../evidence/database/14_automated_import_execution.png)
+- [Record Count Validation](../evidence/database/15_import_record_validation.png)
+
+## 11. Current Limitations
+
+The current importer supports one product line per
+source order. Future multi-line orders require stable
+source order-item identifiers.
+
+Production file names and data formats must be verified
+against the integration team's final datasets.
+
+Duplicate-safe re-execution and rollback behavior
+require separate verification tests.
