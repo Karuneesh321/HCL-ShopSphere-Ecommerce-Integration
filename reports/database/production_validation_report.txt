@@ -1,0 +1,43 @@
+=================================================================
+SHOPSPHERE - DATABASE VALIDATION REPORT
+=================================================================
+
+1. TABLE RECORD COUNTS
+Customers                          0
+Products                           0
+Orders                             0
+Order_Items                        0
+Payments                           0
+Deliveries                         0
+TOTAL RECORDS                      0
+
+2. STRUCTURAL VALIDATION
+PRIMARY KEY          Actual: 6 Expected: 6 [PASS]
+FOREIGN KEY          Actual: 5 Expected: 5 [PASS]
+CHECK                Actual: 8 Expected: 8 [PASS]
+UNIQUE               Actual: 1 Expected: 1 [PASS]
+Custom indexes       Actual: 12 Expected: 12 [PASS]
+
+3. DATA INTEGRITY CHECKS
+[NOT TESTED] Duplicate source orders: 0
+[NOT TESTED] Invalid customer references: 0
+[NOT TESTED] Invalid product references: 0
+[NOT TESTED] Orphan order items: 0
+[NOT TESTED] Invalid payment references: 0
+[NOT TESTED] Invalid delivery references: 0
+[NOT TESTED] Invalid item quantities: 0
+[NOT TESTED] Invalid item amounts: 0
+
+4. BUSINESS RECONCILIATION CHECKS
+Unmapped customers: 0
+Unmatched payments: 0
+Unmatched deliveries: 0
+Orders without items: 0
+Cancelled orders with successful payments: 0
+Delivered orders without delivery confirmation: 0
+Invalid delivery dates: 0
+
+=================================================================
+SCHEMA VALIDATION: PASS
+DATA VALIDATION: PENDING - DATASET NOT FULLY LOADED
+=================================================================

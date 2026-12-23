@@ -1,0 +1,9 @@
++-------------+-------------+-----------------------+------------------------+
+| TABLE_NAME  | COLUMN_NAME | REFERENCED_TABLE_NAME | REFERENCED_COLUMN_NAME |
++-------------+-------------+-----------------------+------------------------+
+| Deliveries  | order_id    | Orders                | order_id               |
+| Order_Items | order_id    | Orders                | order_id               |
+| Order_Items | product_id  | Products              | product_id             |
+| Orders      | customer_id | Customers             | customer_id            |
+| Payments    | order_id    | Orders                | order_id               |
++-------------+-------------+-----------------------+------------------------+

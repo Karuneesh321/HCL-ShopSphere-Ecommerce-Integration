@@ -1,0 +1,4 @@
+customer_id,customer_name,email,mobile_number,city,registration_date
+TEST-C001,Test Customer 1,c1@example.com,9000000001,Bengaluru,2026-01-01
+TEST-C002,Test Customer 2,c2@example.com,9000000002,Mumbai,2026-01-02
+TEST-C003,Test Customer 3,c3@example.com,9000000003,Delhi,2026-01-03

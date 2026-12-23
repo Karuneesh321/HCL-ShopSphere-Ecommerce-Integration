@@ -1,0 +1,77 @@
++-------------------------+
+| database_name           |
++-------------------------+
+| shopsphere_ecommerce_db |
++-------------------------+
++-----------------------------------+
+| Tables_in_shopsphere_ecommerce_db |
++-----------------------------------+
+| Customers                         |
+| Deliveries                        |
+| Order_Items                       |
+| Orders                            |
+| Payments                          |
+| Products                          |
++-----------------------------------+
++-------------------+--------------+------+-----+---------+-------+
+| Field             | Type         | Null | Key | Default | Extra |
++-------------------+--------------+------+-----+---------+-------+
+| customer_id       | varchar(20)  | NO   | PRI | NULL    |       |
+| customer_name     | varchar(100) | NO   |     | NULL    |       |
+| email             | varchar(150) | YES  |     | NULL    |       |
+| mobile_number     | varchar(20)  | YES  | MUL | NULL    |       |
+| city              | varchar(100) | YES  | MUL | NULL    |       |
+| registration_date | date         | YES  |     | NULL    |       |
++-------------------+--------------+------+-----+---------+-------+
++----------------+---------------+------+-----+---------+-------+
+| Field          | Type          | Null | Key | Default | Extra |
++----------------+---------------+------+-----+---------+-------+
+| product_id     | varchar(20)   | NO   | PRI | NULL    |       |
+| product_name   | varchar(150)  | NO   |     | NULL    |       |
+| category       | varchar(100)  | YES  | MUL | NULL    |       |
+| brand          | varchar(100)  | YES  |     | NULL    |       |
+| unit_price     | decimal(12,2) | NO   |     | NULL    |       |
+| stock_quantity | int           | NO   |     | NULL    |       |
++----------------+---------------+------+-----+---------+-------+
++-----------------+-------------+------+-----+---------+-------+
+| Field           | Type        | Null | Key | Default | Extra |
++-----------------+-------------+------+-----+---------+-------+
+| order_id        | varchar(30) | NO   | PRI | NULL    |       |
+| source_order_id | varchar(30) | NO   |     | NULL    |       |
+| source_system   | varchar(20) | NO   | MUL | NULL    |       |
+| customer_id     | varchar(20) | YES  | MUL | NULL    |       |
+| order_date      | datetime    | NO   | MUL | NULL    |       |
+| order_status    | varchar(30) | NO   | MUL | NULL    |       |
++-----------------+-------------+------+-----+---------+-------+
++---------------+---------------+------+-----+---------+------------------+
+| Field         | Type          | Null | Key | Default | Extra            |
++---------------+---------------+------+-----+---------+------------------+
+| order_item_id | bigint        | NO   | PRI | NULL    | auto_increment   |
+| order_id      | varchar(30)   | NO   | MUL | NULL    |                  |
+| product_id    | varchar(20)   | NO   | MUL | NULL    |                  |
+| quantity      | int           | NO   |     | NULL    |                  |
+| unit_price    | decimal(12,2) | NO   |     | NULL    |                  |
+| item_amount   | decimal(14,2) | YES  |     | NULL    | STORED GENERATED |
++---------------+---------------+------+-----+---------+------------------+
++-----------------+---------------+------+-----+---------+-------+
+| Field           | Type          | Null | Key | Default | Extra |
++-----------------+---------------+------+-----+---------+-------+
+| payment_id      | varchar(30)   | NO   | PRI | NULL    |       |
+| order_id        | varchar(30)   | YES  | MUL | NULL    |       |
+| order_reference | varchar(30)   | YES  | MUL | NULL    |       |
+| payment_date    | datetime      | YES  | MUL | NULL    |       |
+| payment_method  | varchar(30)   | YES  |     | NULL    |       |
+| payment_amount  | decimal(14,2) | NO   |     | NULL    |       |
+| payment_status  | varchar(30)   | NO   | MUL | NULL    |       |
++-----------------+---------------+------+-----+---------+-------+
++-----------------+--------------+------+-----+---------+-------+
+| Field           | Type         | Null | Key | Default | Extra |
++-----------------+--------------+------+-----+---------+-------+
+| delivery_id     | varchar(30)  | NO   | PRI | NULL    |       |
+| order_id        | varchar(30)  | YES  | MUL | NULL    |       |
+| order_reference | varchar(30)  | YES  | MUL | NULL    |       |
+| courier_partner | varchar(100) | YES  |     | NULL    |       |
+| dispatch_date   | datetime     | YES  |     | NULL    |       |
+| delivery_date   | datetime     | YES  | MUL | NULL    |       |
+| delivery_status | varchar(30)  | NO   | MUL | NULL    |       |
++-----------------+--------------+------+-----+---------+-------+
