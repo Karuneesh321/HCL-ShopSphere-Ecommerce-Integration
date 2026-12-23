@@ -74,7 +74,7 @@ def standardize_orders(df, customers, products):
 
     df["quantity"] = pd.to_numeric(df["quantity"], errors="coerce")
     df["unit_price"] = pd.to_numeric(df["unit_price"], errors="coerce")
-    df["order_date"] = pd.to_datetime(df["order_date"], errors="coerce")
+    df["order_date"] = pd.to_datetime(df["order_date"], errors="coerce", dayfirst=True)
 
     df["order_amount"] = df["quantity"] * df["unit_price"]
 
@@ -107,7 +107,19 @@ def main():
         ignore_index=True
     )
 
-    unified.to_csv(UNIFIED_DIR / "unified_orders.csv", index=False)
+    # Remove only completely identical records
+    before_deduplication = len(unified)
+
+    unified = unified.drop_duplicates().reset_index(drop=True)
+
+    duplicates_removed = before_deduplication - len(unified)
+
+    print(f"Exact duplicate records removed: {duplicates_removed}")
+
+    unified.to_csv(
+        UNIFIED_DIR / "unified_orders.csv",
+        index=False
+    )
 
     print("Order integration completed.")
     print(f"Website records: {len(website_unified)}")
