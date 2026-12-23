@@ -53,9 +53,54 @@ existing data.
 
 - [x] MySQL environment verification
 - [x] Database creation
-- [ ] Six relational tables
-- [ ] Primary and foreign key relationships
+- [x] Six relational tables
+- [x] Primary and foreign key relationships
 - [ ] Constraints and indexes
 - [ ] Automated data loading
 - [ ] Incremental loading
 - [ ] Database integrity validation
+
+## 8. Relational Database Schema
+
+The database contains six core relational tables.
+
+| Table | Primary Key | Purpose |
+|---|---|---|
+| Customers | customer_id | Customer master |
+| Products | product_id | Product master |
+| Orders | order_id | Consolidated order headers |
+| Order_Items | order_item_id | Individual product lines |
+| Payments | payment_id | Payment transactions |
+| Deliveries | delivery_id | Delivery information |
+
+## 9. Foreign Key Relationships
+
+- Customers to Orders: One-to-many
+- Orders to Order_Items: One-to-many
+- Products to Order_Items: One-to-many
+- Orders to Payments: One-to-many
+- Orders to Deliveries: One-to-many
+
+## 10. Data Integrity Controls
+
+- Six primary key constraints.
+- Five foreign key constraints.
+- Eight CHECK constraints.
+- Composite uniqueness for source orders.
+- Automated item amount calculation.
+- Uppercase standardised status values.
+- Nullable payment and delivery order references.
+- InnoDB transactional storage engine.
+- Original source identifiers retained for traceability.
+
+Unmatched payments and deliveries retain their original
+order_reference for reconciliation.
+
+Unmatched customer references may be represented using
+NULL while retaining the original reference in audit data.
+
+## 11. Schema Evidence
+
+- [Table Creation](../evidence/database/05_table_creation.png)
+- [Database Relationships](../evidence/database/06_database_relationships.png)
+- [Database Constraints](../evidence/database/07_database_constraints.png)
