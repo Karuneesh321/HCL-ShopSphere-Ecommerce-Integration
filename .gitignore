@@ -8,12 +8,11 @@ venv/
 *.log
 
 # Ignore generated data; retain folder structure
-data/raw/*
+# Ignore generated processed and unified data
 data/processed/*
 data/unified/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
-!data/unified/.gitkeep
+
+# Keep raw source datasets in GitHub
 
 # Ignore temporary files
 .DS_Store
