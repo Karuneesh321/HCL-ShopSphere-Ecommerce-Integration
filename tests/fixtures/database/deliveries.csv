@@ -1,0 +1,4 @@
+delivery_id,order_reference,courier_partner,dispatch_date,delivery_date,delivery_status
+TEST-DEL001,TEST001,Test Courier,2026-12-02,2026-12-04,DELIVERED
+TEST-DEL002,TEST002,Test Courier,2026-12-03,2026-12-05,DELIVERED
+TEST-DEL003,UNKNOWN002,Test Courier,2026-12-05,,DISPATCHED
