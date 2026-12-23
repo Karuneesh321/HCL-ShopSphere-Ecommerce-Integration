@@ -5,3 +5,4 @@ pymysql
 python-dotenv
 pytest
 openpyxl
+mysql-connector-python

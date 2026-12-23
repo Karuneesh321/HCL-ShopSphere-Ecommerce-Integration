@@ -1,0 +1,1 @@
+order_id,source_order_id,source_system,customer_id,product_id,order_date,quantity,unit_price,order_amount,order_status,customer_mapping_status,product_mapping_status,validation_errors

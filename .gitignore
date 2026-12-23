@@ -11,9 +11,16 @@ venv/
 # Ignore generated processed and unified data
 data/processed/*
 data/unified/*
+!data/unified/unified_orders.csv
+!data/unified/invalid_order_records.csv
+!data/unified/duplicate_order_ids.csv
+!data/unified/unmatched_customer_records.csv
+!data/unified/unmatched_product_records.csv
+!data/unified/order_mapping_summary.csv
 
 # Keep raw source datasets in GitHub
 
 # Ignore temporary files
 .DS_Store
 Thumbs.db
+*.pyc

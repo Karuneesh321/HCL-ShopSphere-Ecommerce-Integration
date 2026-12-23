@@ -1,0 +1,26 @@
+================================================================================
+SHOPSPHERE - AUTOMATED BUSINESS ANOMALY TEST
+DATABASE: ShopSphere_Ecommerce_Test_DB
+================================================================================
+[PASS] Duplicate source orders                     Expected: 0 Actual: 0
+[PASS] Unmapped customers                          Expected: 0 Actual: 0
+[PASS] Unmatched payments                          Expected: 1 Actual: 1
+[PASS] Unmatched deliveries                        Expected: 1 Actual: 1
+[PASS] Cancelled orders with successful payments   Expected: 1 Actual: 1
+[PASS] Delivered orders without confirmation       Expected: 1 Actual: 1
+[PASS] Payment amount mismatches                   Expected: 1 Actual: 1
+[PASS] Orders without items                        Expected: 0 Actual: 0
+[PASS] Invalid delivery dates                      Expected: 0 Actual: 0
+--------------------------------------------------------------------------------
+PAYMENT MISMATCH DETAILS
+Order ID       : ORD-TEST002
+Order amount   : INR 4000.00
+Paid amount    : INR 3500.00
+Difference     : INR 500.00
+--------------------------------------------------------------------------------
+TESTS EXECUTED : 9
+TESTS PASSED   : 9
+TESTS FAILED   : 0
+SUCCESS RATE   : 100.00%
+FINAL ANOMALY TEST: PASS
+================================================================================

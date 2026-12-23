@@ -1,0 +1,32 @@
+=================================================================
+SHOPSPHERE - TRANSACTION ROLLBACK TEST
+=================================================================
+=================================================================
+SHOPSPHERE - AUTOMATED DATABASE IMPORT
+=================================================================
+Mode     : TEST
+Database : ShopSphere_Ecommerce_Test_DB
+Source   : /private/var/folders/f1/dvn7k11s5wgd_0xpt63n3d640000gn/T/shopsphere_rollback_mn6c_vva
+-----------------------------------------------------------------
+[OK] Customers processed : 5
+[OK] Products processed  : 4
+ERROR: Unknown product: INVALID-PRODUCT
+IMPORT FAILED - UNCOMMITTED CHANGES ROLLED BACK
+
+-----------------------------------------------------------------
+Table                 Before   After    Status
+Customers                  4       4      PASS
+Products                   4       4      PASS
+Orders                     6       6      PASS
+Order_Items                6       6      PASS
+Payments                   6       6      PASS
+Deliveries                 4       4      PASS
+-----------------------------------------------------------------
+[PASS] Expected import failure
+[PASS] All table contents unchanged
+[PASS] Temporary customer rolled back
+-----------------------------------------------------------------
+TOTAL RECORDS BEFORE: 30
+TOTAL RECORDS AFTER : 30
+FINAL ROLLBACK TEST: PASS
+=================================================================

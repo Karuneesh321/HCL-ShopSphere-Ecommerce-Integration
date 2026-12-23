@@ -1,0 +1,4 @@
+product_id,product_name,category,brand,unit_price,stock_quantity
+TEST-P001,Test Laptop,Electronics,Test Brand,50000,20
+TEST-P002,Test Headphones,Electronics,Test Brand,2000,100
+TEST-P003,Test Shoes,Fashion,Test Brand,1500,50
