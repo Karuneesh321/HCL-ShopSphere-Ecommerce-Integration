@@ -1,0 +1,201 @@
+product_id,product_name,category,brand,unit_price,stock_quantity
+PROD001,Home Product 001,Home & Kitchen,Zenith,38480.83,59
+PROD002,Books Product 002,Books,Zenith,9401.19,46
+PROD003,Sports Product 003,Sports,NovaTech,20157.07,232
+PROD004,Fashion Product 004,Fashion,Zenith,23193.02,288
+PROD005,Electronics Product 005,Electronics,FitPro,25233.67,370
+PROD006,Electronics Product 006,Electronics,NovaTech,17937.90,381
+PROD007,Fashion Product 007,Fashion,NovaTech,26107.92,216
+PROD008,Home Product 008,Home & Kitchen,NovaTech,31576.94,478
+PROD009,Electronics Product 009,Electronics,Zenith,44378.93,16
+PROD010,Home Product 010,Home & Kitchen,HomeNest,18516.65,392
+PROD011,Books Product 011,Books,Aero,44029.31,191
+PROD012,Beauty Product 012,Beauty,Aero,20293.91,192
+PROD013,Electronics Product 013,Electronics,HomeNest,30786.00,334
+PROD014,Home Product 014,Home & Kitchen,Aero,5513.88,270
+PROD015,Fashion Product 015,Fashion,GlowCare,32807.77,427
+PROD016,Electronics Product 016,Electronics,FitPro,34076.59,237
+PROD017,Books Product 017,Books,Aero,32415.13,272
+PROD018,Beauty Product 018,Beauty,GlowCare,37086.37,235
+PROD019,Home Product 019,Home & Kitchen,GlowCare,7148.59,479
+PROD020,Books Product 020,Books,NovaTech,34493.71,414
+PROD021,Books Product 021,Books,NovaTech,18981.40,123
+PROD022,Fashion Product 022,Fashion,NovaTech,3213.70,228
+PROD023,Sports Product 023,Sports,NovaTech,30306.33,125
+PROD024,Books Product 024,Books,Zenith,2180.85,119
+PROD025,Sports Product 025,Sports,NovaTech,9932.88,71
+PROD026,Sports Product 026,Sports,GlowCare,44708.05,417
+PROD027,Books Product 027,Books,ReadMore,26009.32,121
+PROD028,Home Product 028,Home & Kitchen,GlowCare,39456.25,211
+PROD029,Home Product 029,Home & Kitchen,HomeNest,12526.17,320
+PROD030,Books Product 030,Books,Zenith,19338.01,24
+PROD031,Home Product 031,Home & Kitchen,Aero,42383.01,402
+PROD032,Sports Product 032,Sports,Aero,14478.62,209
+PROD033,Fashion Product 033,Fashion,HomeNest,13634.30,386
+PROD034,Sports Product 034,Sports,GlowCare,21413.12,153
+PROD035,Books Product 035,Books,Zenith,6666.10,468
+PROD036,Electronics Product 036,Electronics,Aero,25394.45,285
+PROD037,Sports Product 037,Sports,GlowCare,6206.49,130
+PROD038,Fashion Product 038,Fashion,UrbanWeave,14995.11,472
+PROD039,Beauty Product 039,Beauty,UrbanWeave,38151.42,274
+PROD040,Books Product 040,Books,NovaTech,37357.23,137
+PROD041,Beauty Product 041,Beauty,NovaTech,30380.18,447
+PROD042,Electronics Product 042,Electronics,GlowCare,8628.90,245
+PROD043,Fashion Product 043,Fashion,ReadMore,39152.30,155
+PROD044,Electronics Product 044,Electronics,GlowCare,9688.20,492
+PROD045,Books Product 045,Books,Zenith,5454.88,468
+PROD046,Fashion Product 046,Fashion,GlowCare,31363.75,203
+PROD047,Fashion Product 047,Fashion,FitPro,24932.70,194
+PROD048,Beauty Product 048,Beauty,ReadMore,24107.06,157
+PROD049,Home Product 049,Home & Kitchen,Zenith,16311.44,238
+PROD050,Electronics Product 050,Electronics,Zenith,36165.99,389
+PROD051,Home Product 051,Home & Kitchen,ReadMore,41161.92,160
+PROD052,Beauty Product 052,Beauty,GlowCare,2247.10,379
+PROD053,Fashion Product 053,Fashion,Aero,925.67,151
+PROD054,Fashion Product 054,Fashion,GlowCare,8988.59,194
+PROD055,Sports Product 055,Sports,Zenith,37534.48,281
+PROD056,Books Product 056,Books,ReadMore,42467.16,131
+PROD057,Beauty Product 057,Beauty,Zenith,43499.54,235
+PROD058,Fashion Product 058,Fashion,ReadMore,33027.93,86
+PROD059,Fashion Product 059,Fashion,Zenith,32469.77,94
+PROD060,Sports Product 060,Sports,NovaTech,44566.48,268
+PROD061,Electronics Product 061,Electronics,UrbanWeave,37790.11,483
+PROD062,Books Product 062,Books,NovaTech,2372.49,211
+PROD063,Fashion Product 063,Fashion,GlowCare,37945.85,34
+PROD064,Books Product 064,Books,GlowCare,6965.28,258
+PROD065,Beauty Product 065,Beauty,Zenith,16918.76,337
+PROD066,Beauty Product 066,Beauty,Aero,903.80,6
+PROD067,Electronics Product 067,Electronics,FitPro,23917.44,274
+PROD068,Home Product 068,Home & Kitchen,Aero,967.01,412
+PROD069,Fashion Product 069,Fashion,UrbanWeave,4993.44,268
+PROD070,Fashion Product 070,Fashion,FitPro,10994.64,417
+PROD071,Home Product 071,Home & Kitchen,Aero,12175.42,40
+PROD072,Home Product 072,Home & Kitchen,Zenith,43176.50,289
+PROD073,Fashion Product 073,Fashion,GlowCare,44562.43,153
+PROD074,Books Product 074,Books,UrbanWeave,37297.01,334
+PROD075,Books Product 075,Books,UrbanWeave,34229.21,207
+PROD076,Beauty Product 076,Beauty,Zenith,17096.57,28
+PROD077,Books Product 077,Books,HomeNest,622.38,42
+PROD078,Beauty Product 078,Beauty,ReadMore,38070.62,289
+PROD079,Electronics Product 079,Electronics,NovaTech,40286.54,117
+PROD080,Fashion Product 080,Fashion,Zenith,40576.93,138
+PROD081,Electronics Product 081,Electronics,FitPro,41602.26,460
+PROD082,Sports Product 082,Sports,NovaTech,25444.81,91
+PROD083,Home Product 083,Home & Kitchen,GlowCare,900.50,300
+PROD084,Fashion Product 084,Fashion,Aero,33900.75,475
+PROD085,Electronics Product 085,Electronics,GlowCare,13606.90,290
+PROD086,Beauty Product 086,Beauty,ReadMore,30530.84,196
+PROD087,Books Product 087,Books,UrbanWeave,6468.93,256
+PROD088,Books Product 088,Books,NovaTech,43849.66,50
+PROD089,Beauty Product 089,Beauty,UrbanWeave,10599.28,174
+PROD090,Sports Product 090,Sports,Aero,34651.22,496
+PROD091,Home Product 091,Home & Kitchen,FitPro,1526.26,401
+PROD092,Beauty Product 092,Beauty,ReadMore,22178.53,283
+PROD093,Beauty Product 093,Beauty,Aero,19546.22,43
+PROD094,Sports Product 094,Sports,GlowCare,13432.30,365
+PROD095,Electronics Product 095,Electronics,HomeNest,3874.38,194
+PROD096,Books Product 096,Books,HomeNest,35318.07,378
+PROD097,Beauty Product 097,Beauty,UrbanWeave,14386.50,46
+PROD098,Electronics Product 098,Electronics,Zenith,42444.56,184
+PROD099,Home Product 099,Home & Kitchen,UrbanWeave,4779.07,95
+PROD100,Beauty Product 100,Beauty,Aero,20307.65,52
+PROD101,Electronics Product 101,Electronics,UrbanWeave,4214.01,305
+PROD102,Sports Product 102,Sports,Aero,35342.64,6
+PROD103,Home Product 103,Home & Kitchen,UrbanWeave,18738.10,371
+PROD104,Sports Product 104,Sports,GlowCare,40753.20,292
+PROD105,Sports Product 105,Sports,Aero,7796.48,86
+PROD106,Fashion Product 106,Fashion,FitPro,12246.84,252
+PROD107,Fashion Product 107,Fashion,Aero,3033.43,141
+PROD108,Beauty Product 108,Beauty,UrbanWeave,13628.20,184
+PROD109,Home Product 109,Home & Kitchen,Zenith,42501.10,304
+PROD110,Sports Product 110,Sports,UrbanWeave,8959.76,69
+PROD111,Home Product 111,Home & Kitchen,Aero,502.18,170
+PROD112,Sports Product 112,Sports,ReadMore,17218.45,225
+PROD113,Home Product 113,Home & Kitchen,HomeNest,19491.04,153
+PROD114,Home Product 114,Home & Kitchen,GlowCare,27223.47,245
+PROD115,Home Product 115,Home & Kitchen,Aero,8157.33,495
+PROD116,Home Product 116,Home & Kitchen,Zenith,13256.17,495
+PROD117,Sports Product 117,Sports,ReadMore,35232.23,192
+PROD118,Home Product 118,Home & Kitchen,Aero,36778.77,186
+PROD119,Electronics Product 119,Electronics,GlowCare,41956.54,303
+PROD120,Sports Product 120,Sports,NovaTech,8259.92,487
+PROD121,Books Product 121,Books,GlowCare,20880.14,224
+PROD122,Home Product 122,Home & Kitchen,UrbanWeave,37441.26,419
+PROD123,Beauty Product 123,Beauty,HomeNest,30349.07,324
+PROD124,Home Product 124,Home & Kitchen,HomeNest,11041.79,366
+PROD125,Beauty Product 125,Beauty,UrbanWeave,35550.43,229
+PROD126,Sports Product 126,Sports,Aero,21669.19,273
+PROD127,Sports Product 127,Sports,Aero,41572.53,278
+PROD128,Electronics Product 128,Electronics,ReadMore,35624.09,359
+PROD129,Sports Product 129,Sports,UrbanWeave,26802.73,55
+PROD130,Fashion Product 130,Fashion,ReadMore,29660.21,85
+PROD131,Books Product 131,Books,Aero,27647.58,495
+PROD132,Home Product 132,Home & Kitchen,Aero,43464.08,54
+PROD133,Electronics Product 133,Electronics,GlowCare,4616.67,261
+PROD134,Books Product 134,Books,GlowCare,23441.66,228
+PROD135,Home Product 135,Home & Kitchen,HomeNest,17722.20,176
+PROD136,Electronics Product 136,Electronics,FitPro,21827.63,212
+PROD137,Electronics Product 137,Electronics,HomeNest,5399.02,178
+PROD138,Home Product 138,Home & Kitchen,GlowCare,15568.73,266
+PROD139,Beauty Product 139,Beauty,UrbanWeave,15803.20,224
+PROD140,Books Product 140,Books,ReadMore,31414.69,34
+PROD141,Home Product 141,Home & Kitchen,UrbanWeave,2200.85,11
+PROD142,Home Product 142,Home & Kitchen,HomeNest,29228.70,476
+PROD143,Books Product 143,Books,HomeNest,11126.54,282
+PROD144,Fashion Product 144,Fashion,Aero,15027.67,490
+PROD145,Beauty Product 145,Beauty,Aero,10586.36,322
+PROD146,Fashion Product 146,Fashion,Aero,8549.32,202
+PROD147,Electronics Product 147,Electronics,GlowCare,33234.74,230
+PROD148,Sports Product 148,Sports,NovaTech,19443.40,360
+PROD149,Fashion Product 149,Fashion,UrbanWeave,9418.35,295
+PROD150,Electronics Product 150,Electronics,HomeNest,36017.51,187
+PROD151,Home Product 151,Home & Kitchen,UrbanWeave,9028.12,134
+PROD152,Books Product 152,Books,ReadMore,38845.98,305
+PROD153,Beauty Product 153,Beauty,UrbanWeave,27586.23,178
+PROD154,Home Product 154,Home & Kitchen,HomeNest,38079.04,416
+PROD155,Books Product 155,Books,FitPro,31827.98,470
+PROD156,Sports Product 156,Sports,HomeNest,26639.13,160
+PROD157,Electronics Product 157,Electronics,UrbanWeave,10887.30,93
+PROD158,Home Product 158,Home & Kitchen,Aero,31265.65,214
+PROD159,Sports Product 159,Sports,Aero,6375.59,216
+PROD160,Fashion Product 160,Fashion,HomeNest,22002.31,284
+PROD161,Fashion Product 161,Fashion,HomeNest,22135.45,95
+PROD162,Home Product 162,Home & Kitchen,NovaTech,37920.78,443
+PROD163,Home Product 163,Home & Kitchen,Zenith,42842.47,69
+PROD164,Fashion Product 164,Fashion,Zenith,36721.49,209
+PROD165,Books Product 165,Books,Zenith,22228.81,250
+PROD166,Fashion Product 166,Fashion,NovaTech,3902.73,407
+PROD167,Fashion Product 167,Fashion,FitPro,13284.92,115
+PROD168,Sports Product 168,Sports,Zenith,13131.72,289
+PROD169,Books Product 169,Books,Zenith,34809.91,281
+PROD170,Sports Product 170,Sports,UrbanWeave,5270.97,137
+PROD171,Sports Product 171,Sports,ReadMore,37082.89,277
+PROD172,Electronics Product 172,Electronics,Zenith,34247.95,279
+PROD173,Fashion Product 173,Fashion,UrbanWeave,44541.94,376
+PROD174,Books Product 174,Books,FitPro,33860.03,447
+PROD175,Electronics Product 175,Electronics,ReadMore,20347.46,441
+PROD176,Electronics Product 176,Electronics,UrbanWeave,19869.77,397
+PROD177,Fashion Product 177,Fashion,ReadMore,9601.75,440
+PROD178,Books Product 178,Books,Aero,27539.34,84
+PROD179,Sports Product 179,Sports,GlowCare,6436.87,416
+PROD180,Fashion Product 180,Fashion,ReadMore,36283.54,272
+PROD181,Home Product 181,Home & Kitchen,HomeNest,26938.82,165
+PROD182,Books Product 182,Books,FitPro,13309.33,487
+PROD183,Sports Product 183,Sports,UrbanWeave,44349.86,69
+PROD184,Beauty Product 184,Beauty,FitPro,41360.76,443
+PROD185,Books Product 185,Books,HomeNest,5883.72,127
+PROD186,Fashion Product 186,Fashion,GlowCare,32070.20,389
+PROD187,Books Product 187,Books,HomeNest,17792.39,295
+PROD188,Books Product 188,Books,Aero,12237.80,192
+PROD189,Beauty Product 189,Beauty,UrbanWeave,3582.20,206
+PROD190,Sports Product 190,Sports,ReadMore,33790.90,232
+PROD191,Beauty Product 191,Beauty,NovaTech,14861.89,444
+PROD192,Books Product 192,Books,Zenith,4371.84,325
+PROD193,Books Product 193,Books,UrbanWeave,31438.24,407
+PROD194,Sports Product 194,Sports,Aero,18017.07,422
+PROD195,Fashion Product 195,Fashion,ReadMore,22362.72,424
+PROD196,Home Product 196,Home & Kitchen,HomeNest,15330.77,289
+PROD197,Beauty Product 197,Beauty,NovaTech,35515.79,23
+PROD198,Electronics Product 198,Electronics,Zenith,28252.47,8
+PROD199,Electronics Product 199,Electronics,HomeNest,41838.52,225
+PROD200,Beauty Product 200,Beauty,Aero,229.28,103
