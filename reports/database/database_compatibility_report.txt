@@ -1,0 +1,45 @@
+===== DATABASE COMPATIBILITY AUDIT =====
+
+===== DATE VALIDATION =====
+customers.registration_date: 0 | PASS
+unified_orders.order_date: 15 | FAIL
+payments.payment_date: 0 | PASS
+deliveries.dispatch_date: 0 | PASS
+deliveries.delivery_date: 0 | PASS
+
+===== NUMERIC VALIDATION =====
+Invalid product prices: 0 | PASS
+Invalid stock quantities: 0 | PASS
+Invalid payment amounts: 0 | PASS
+Invalid order unit prices: 12 | FAIL
+Invalid order amounts: 1081 | FAIL
+
+===== FIELD LENGTH VALIDATION =====
+customers.customer_id: 0 | PASS
+customers.customer_name: 0 | PASS
+customers.email: 0 | PASS
+customers.mobile_number: 0 | PASS
+customers.city: 0 | PASS
+products.product_id: 0 | PASS
+products.product_name: 0 | PASS
+products.category: 0 | PASS
+products.brand: 0 | PASS
+unified_orders.order_id: 0 | PASS
+unified_orders.source_order_id: 0 | PASS
+unified_orders.source_system: 0 | PASS
+unified_orders.customer_id: 0 | PASS
+unified_orders.product_id: 0 | PASS
+unified_orders.order_status: 0 | PASS
+payments.payment_id: 0 | PASS
+payments.order_reference: 0 | PASS
+payments.payment_method: 0 | PASS
+payments.payment_status: 0 | PASS
+deliveries.delivery_id: 0 | PASS
+deliveries.order_reference: 0 | PASS
+deliveries.courier_partner: 0 | PASS
+deliveries.delivery_status: 0 | PASS
+
+===== FINAL SUMMARY =====
+Failed compatibility checks: 3
+Failed checks: ['unified_orders.order_date', 'Invalid order unit prices', 'Invalid order amounts']
+RESULT: FAIL
