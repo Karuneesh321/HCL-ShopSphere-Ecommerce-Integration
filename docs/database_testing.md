@@ -188,3 +188,42 @@ Evidence:
 
 - [Incremental Loading](../evidence/database/17_incremental_loading.png)
 - [Incremental Validation](../evidence/database/18_incremental_validation.png)
+
+## 14. Transaction Rollback Testing
+
+Script: src/test_database_rollback.py
+
+Objective: Verify database atomicity during
+a failed ingestion transaction.
+
+### Test Procedure
+
+1. Capture the complete baseline database contents.
+2. Generate temporary invalid input files.
+3. Insert a new customer within the transaction.
+4. Introduce an invalid product reference.
+5. Trigger automatic transaction rollback.
+6. Compare database contents before and after.
+
+### Test Results
+
+| Validation | Result |
+|---|---|
+| Expected import failure | PASS |
+| All table contents unchanged | PASS |
+| Temporary customer rolled back | PASS |
+| Records before failure | 30 |
+| Records after rollback | 30 |
+| Final rollback test | PASS |
+
+The test compares complete table contents rather
+than relying only on record counts.
+
+Temporary invalid datasets are automatically removed
+after execution.
+
+Testing was performed exclusively in the isolated
+ShopSphere_Ecommerce_Test_DB database.
+
+Evidence:
+[Transaction Rollback](../evidence/database/19_transaction_rollback.png)
