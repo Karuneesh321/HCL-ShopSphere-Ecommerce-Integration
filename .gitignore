@@ -21,3 +21,5 @@ Thumbs.db
 
 # Temporary production staging datasets
 data/staging/
+
+exports/
