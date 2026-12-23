@@ -1,0 +1,20 @@
+=================================================================
+SHOPSPHERE - AUTOMATED DATABASE IMPORT
+=================================================================
+Mode     : PRODUCTION
+Database : ShopSphere_Ecommerce_DB
+Source   : /Users/nandithagn/Desktop/HCLHackathon Preparation/Day_03_Ecommerce_Data_Integration/HCL-ShopSphere-Ecommerce-Integration/data/staging
+-----------------------------------------------------------------
+[OK] Customers processed : 1000
+[OK] Products processed  : 200
+[OK] Orders processed    : 8942
+[OK] Order items inserted : 8942
+[OK] Order items updated  : 0
+[OK] Payments processed  : 8482
+[INFO] Unmatched payments: 83
+[OK] Deliveries processed : 7652
+[INFO] Unmatched deliveries: 65
+-----------------------------------------------------------------
+TRANSACTION STATUS: COMMITTED
+FINAL IMPORT STATUS: SUCCESS
+=================================================================

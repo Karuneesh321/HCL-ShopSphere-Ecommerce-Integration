@@ -25,3 +25,6 @@ data/unified/*
 .DS_Store
 Thumbs.db
 *.pyc
+
+# Temporary production staging datasets
+data/staging/
