@@ -55,7 +55,7 @@ existing data.
 - [x] Database creation
 - [x] Six relational tables
 - [x] Primary and foreign key relationships
-- [ ] Constraints and indexes
+- [x] Constraints and indexes
 - [ ] Automated data loading
 - [ ] Incremental loading
 - [ ] Database integrity validation
@@ -104,3 +104,34 @@ NULL while retaining the original reference in audit data.
 - [Table Creation](../evidence/database/05_table_creation.png)
 - [Database Relationships](../evidence/database/06_database_relationships.png)
 - [Database Constraints](../evidence/database/07_database_constraints.png)
+
+## 12. Database Indexing Strategy
+
+Twelve custom indexes are defined to support
+customer mapping, order analysis, payment
+reconciliation and delivery tracking.
+
+| Table | Custom Indexes |
+|---|---:|
+| Customers | 2 |
+| Products | 1 |
+| Orders | 3 |
+| Order_Items | 0 |
+| Payments | 3 |
+| Deliveries | 3 |
+| Total | 12 |
+
+Existing primary key, unique and foreign key
+indexes are retained.
+
+The index creation script checks for existing
+index names before creation, supporting
+repeatable execution.
+
+Actual performance improvements will be evaluated
+after consolidated data loading using EXPLAIN.
+
+## 13. Indexing and Schema Audit Evidence
+
+- [Database Indexes](../evidence/database/08_database_indexes.png)
+- [Schema Audit](../evidence/database/09_schema_audit.png)
