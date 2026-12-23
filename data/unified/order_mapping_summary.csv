@@ -1,0 +1,10 @@
+metric,value
+website_source_rows,4986
+mobile_source_rows,3971
+total_source_rows,8957
+successfully_integrated_rows,8957
+fully_mapped_integrated_rows,8920
+invalid_rows,0
+duplicate_id_rows,0
+unmatched_customer_rows,22
+unmatched_product_rows,15
