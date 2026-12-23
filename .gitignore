@@ -17,6 +17,7 @@ data/unified/*
 !data/unified/unmatched_customer_records.csv
 !data/unified/unmatched_product_records.csv
 !data/unified/order_mapping_summary.csv
+!data/unified/quarantined_orders.csv
 
 # Keep raw source datasets in GitHub
 

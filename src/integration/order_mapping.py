@@ -81,7 +81,10 @@ def _standardize_orders(df, customers, products, source_system):
 
     customer_ids = set(customers["customer_id"].dropna().astype(str).str.strip())
     product_ids = set(products["product_id"].dropna().astype(str).str.strip())
-    df["customer_mapping_status"] = df["customer_id"].isin(customer_ids)
+    customer_is_mapped = df["customer_id"].isin(customer_ids)
+    df["customer_mapping_status"] = customer_is_mapped.map(
+        {True: "MAPPED_CUSTOMER", False: "UNMAPPED_CUSTOMER"}
+    )
     df["product_mapping_status"] = df["product_id"].isin(product_ids)
 
     duplicate_id = df["source_order_id"].notna() & df["source_order_id"].duplicated(keep=False)
@@ -107,7 +110,9 @@ def _standardize_orders(df, customers, products, source_system):
 def map_website_orders(orders, customers, products):
     df = orders.copy()
     df["source_order_id"] = _clean_text(df["website_order_id"])
-    df["customer_reference_missing"] = _clean_text(df["customer_id"]).isna()
+    df["source_customer_reference"] = _clean_text(df["customer_id"])
+    df["source_product_reference"] = _clean_text(df["product_id"])
+    df["customer_reference_missing"] = df["source_customer_reference"].isna()
     df["customer_id"] = _clean_text(df["customer_id"])
     df["product_id"] = _clean_text(df["product_id"])
     df["order_date"] = df["order_date"]
@@ -125,6 +130,8 @@ def map_mobile_orders(orders, customers, products):
     # A non-unique registered number cannot safely identify one customer.
     phone_lookup = phone_lookup[~phone_lookup["mobile_number"].duplicated(keep=False)]
     df["customer_mobile"] = _clean_text(df["customer_mobile"])
+    df["source_customer_reference"] = df["customer_mobile"]
+    df["source_product_reference"] = _clean_text(df["item_code"])
     df["customer_reference_missing"] = df["customer_mobile"].isna()
     customer_lookup = phone_lookup.set_index("mobile_number")["customer_id"]
     df["customer_id"] = df["customer_mobile"].map(customer_lookup)
@@ -153,42 +160,71 @@ def integrate(processed_dir: Path = PROCESSED_DIR):
     mobile_orders = map_mobile_orders(mobile, customers, products)
     all_orders = pd.concat([website_orders, mobile_orders], ignore_index=True)
 
-    # Keep every valid accepted source order, even when a reference is unmatched.
-    unified = all_orders.loc[all_orders["is_valid"], UNIFIED_COLUMNS].copy()
+    # Quarantine invalid product references; preserve all other valid source orders.
+    product_invalid = ~all_orders["product_mapping_status"]
+    quarantined = all_orders.loc[product_invalid].copy()
+    quarantined["rejection_reason"] = (
+        "INVALID_PRODUCT_REFERENCE: "
+        + quarantined["product_id"].fillna("<MISSING>").astype("string")
+    )
+    quarantined["validation_status"] = "QUARANTINED"
+    quarantine_columns = UNIFIED_COLUMNS + [
+        "source_customer_reference", "source_product_reference",
+        "rejection_reason", "validation_status",
+    ]
+    quarantined = quarantined[quarantine_columns].copy()
+
+    accepted_mask = all_orders["is_valid"] & all_orders["product_mapping_status"]
+    unified = all_orders.loc[accepted_mask, UNIFIED_COLUMNS].copy()
+    unified.loc[
+        unified["customer_mapping_status"].eq("UNMAPPED_CUSTOMER"), "customer_id"
+    ] = pd.NA
     unified["order_date"] = unified["order_date"].dt.strftime("%Y-%m-%d %H:%M:%S")
-    report_columns = UNIFIED_COLUMNS + ["validation_errors"]
-    exceptions = all_orders.loc[~all_orders["is_valid"], report_columns].copy()
+    report_columns = UNIFIED_COLUMNS + [
+        "source_customer_reference", "source_product_reference", "validation_errors"
+    ]
+    exceptions = all_orders.loc[~all_orders["is_valid"] & ~product_invalid, report_columns].copy()
     duplicates = all_orders.loc[
         all_orders["validation_errors"].str.contains("duplicate_source_order_id", regex=False)
     , report_columns].copy()
     unmatched_customers = all_orders.loc[
-        ~all_orders["customer_mapping_status"], report_columns
+        all_orders["customer_mapping_status"].eq("UNMAPPED_CUSTOMER"), report_columns
     ].copy()
-    unmatched_products = all_orders.loc[
-        ~all_orders["product_mapping_status"], report_columns
-    ].copy()
+    unmatched_customers["mapping_reason"] = (
+        "UNMAPPED_CUSTOMER_REFERENCE: "
+        + unmatched_customers["source_customer_reference"].fillna("<MISSING>").astype("string")
+    )
+    unmatched_customers["validation_status"] = "UNMAPPED_CUSTOMER"
+    unmatched_products = quarantined.copy()
 
     summary = pd.DataFrame([
         ("website_source_rows", len(website_orders)),
         ("mobile_source_rows", len(mobile_orders)),
         ("total_source_rows", len(all_orders)),
+        ("accepted_website_orders", int((unified["source_system"] == "WEBSITE").sum())),
+        ("accepted_mobile_orders", int((unified["source_system"] == "MOBILE").sum())),
+        ("accepted_orders", len(unified)),
         ("successfully_integrated_rows", len(unified)),
-        ("fully_mapped_integrated_rows", int((unified["customer_mapping_status"] & unified["product_mapping_status"]).sum())),
+        ("fully_mapped_integrated_rows", int((unified["customer_mapping_status"].eq("MAPPED_CUSTOMER") & unified["product_mapping_status"]).sum())),
+        ("quarantined_orders", len(quarantined)),
+        ("quarantined_website_orders", int((quarantined["source_system"] == "WEBSITE").sum())),
+        ("quarantined_mobile_orders", int((quarantined["source_system"] == "MOBILE").sum())),
+        ("accepted_orders_with_null_customer_id", int(unified["customer_id"].isna().sum())),
         ("invalid_rows", len(exceptions)),
         ("duplicate_id_rows", len(duplicates)),
         ("unmatched_customer_rows", len(unmatched_customers)),
-        ("unmatched_product_rows", len(unmatched_products)),
+        ("invalid_product_reference_rows", len(unmatched_products)),
     ], columns=["metric", "value"])
-    return unified, exceptions, duplicates, unmatched_customers, unmatched_products, summary
+    return unified, quarantined, exceptions, duplicates, unmatched_customers, unmatched_products, summary
 
 
 def main():
     UNIFIED_DIR.mkdir(parents=True, exist_ok=True)
     outputs = integrate()
     names = [
-        "unified_orders.csv", "invalid_order_records.csv", "duplicate_order_ids.csv",
-        "unmatched_customer_records.csv", "unmatched_product_records.csv",
-        "order_mapping_summary.csv",
+        "unified_orders.csv", "quarantined_orders.csv", "invalid_order_records.csv",
+        "duplicate_order_ids.csv", "unmatched_customer_records.csv",
+        "unmatched_product_records.csv", "order_mapping_summary.csv",
     ]
     for frame, name in zip(outputs, names):
         frame.to_csv(UNIFIED_DIR / name, index=False)
