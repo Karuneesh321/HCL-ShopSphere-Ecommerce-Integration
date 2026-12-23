@@ -227,3 +227,46 @@ ShopSphere_Ecommerce_Test_DB database.
 
 Evidence:
 [Transaction Rollback](../evidence/database/19_transaction_rollback.png)
+
+## 15. Automated Business Anomaly Detection
+
+Script: src/test_business_anomalies.py
+
+Objective: Verify detection of intentional business
+inconsistencies using relational SQL queries.
+
+| Validation | Expected | Actual | Status |
+|---|---:|---:|---|
+| Duplicate source orders | 0 | 0 | PASS |
+| Unmapped customers | 0 | 0 | PASS |
+| Unmatched payments | 1 | 1 | PASS |
+| Unmatched deliveries | 1 | 1 | PASS |
+| Cancelled orders with successful payments | 1 | 1 | PASS |
+| Delivered orders without confirmation | 1 | 1 | PASS |
+| Payment amount mismatches | 1 | 1 | PASS |
+| Orders without items | 0 | 0 | PASS |
+| Invalid delivery dates | 0 | 0 | PASS |
+
+### Payment Reconciliation
+
+- Order ID: ORD-TEST002
+- Order amount: INR 4000
+- Paid amount: INR 3500
+- Difference: INR 500
+
+### Test Summary
+
+- Tests executed: 9
+- Tests passed: 9
+- Tests failed: 0
+- Success rate: 100%
+
+Result: PASS
+
+All expected intentional anomalies were detected
+within the isolated synthetic testing database.
+
+These results do not represent production data.
+
+Evidence:
+[Business Anomaly Detection](../evidence/database/20_business_anomaly_detection.png)
