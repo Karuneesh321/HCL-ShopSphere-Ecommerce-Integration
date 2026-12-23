@@ -6,6 +6,9 @@
 **Organization:** HCL Hackathon
 **Date:** 23 December 2026
 
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/5488ec96-894e-419d-ad4f-7cb36de809a3" />
+
+
 ## Status
 
 This folder documents the proposed Power BI setup. No `.pbix` or `.pbit` report is included or claimed by this README. The checked-in dashboard SQL is [`../sql/06_karunesh_bi_dashboard.sql`](../sql/06_karunesh_bi_dashboard.sql). SQL result sets and live database population have not been verified against a MySQL server.
