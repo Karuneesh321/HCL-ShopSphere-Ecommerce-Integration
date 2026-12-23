@@ -122,3 +122,33 @@ against the integration team's final datasets.
 
 Duplicate-safe re-execution and rollback behavior
 require separate verification tests.
+
+## 12. Duplicate-Safe Re-execution Testing
+
+Objective: Verify that repeated ingestion of the
+same datasets does not create duplicate records.
+
+| Validation | Before | After | Status |
+|---|---:|---:|---|
+| Customers | 3 | 3 | PASS |
+| Products | 3 | 3 | PASS |
+| Orders | 5 | 5 | PASS |
+| Order Items | 5 | 5 | PASS |
+| Payments | 5 | 5 | PASS |
+| Deliveries | 3 | 3 | PASS |
+| Total Records | 24 | 24 | PASS |
+
+Additional Results:
+
+- New order items inserted: 0
+- Existing order items updated: 5
+- Duplicate source orders: 0
+- Duplicate order items: 0
+
+Result: PASS
+
+Repeated ingestion preserves record counts under
+the current single-product-line source contract.
+
+Evidence:
+[Duplicate-Safe Import](../evidence/database/16_duplicate_safe_import.png)
