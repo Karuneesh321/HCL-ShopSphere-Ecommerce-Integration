@@ -3,13 +3,13 @@ SHOPSPHERE - DATABASE VALIDATION REPORT
 =================================================================
 
 1. TABLE RECORD COUNTS
-Customers                          0
-Products                           0
-Orders                             0
-Order_Items                        0
-Payments                           0
-Deliveries                         0
-TOTAL RECORDS                      0
+Customers                      1,000
+Products                         200
+Orders                         8,942
+Order_Items                    8,942
+Payments                       8,482
+Deliveries                     7,652
+TOTAL RECORDS                 35,218
 
 2. STRUCTURAL VALIDATION
 PRIMARY KEY          Actual: 6 Expected: 6 [PASS]
@@ -19,25 +19,25 @@ UNIQUE               Actual: 1 Expected: 1 [PASS]
 Custom indexes       Actual: 12 Expected: 12 [PASS]
 
 3. DATA INTEGRITY CHECKS
-[NOT TESTED] Duplicate source orders: 0
-[NOT TESTED] Invalid customer references: 0
-[NOT TESTED] Invalid product references: 0
-[NOT TESTED] Orphan order items: 0
-[NOT TESTED] Invalid payment references: 0
-[NOT TESTED] Invalid delivery references: 0
-[NOT TESTED] Invalid item quantities: 0
-[NOT TESTED] Invalid item amounts: 0
+[PASS] Duplicate source orders: 0
+[PASS] Invalid customer references: 0
+[PASS] Invalid product references: 0
+[PASS] Orphan order items: 0
+[PASS] Invalid payment references: 0
+[PASS] Invalid delivery references: 0
+[PASS] Invalid item quantities: 0
+[PASS] Invalid item amounts: 0
 
 4. BUSINESS RECONCILIATION CHECKS
-Unmapped customers: 0
-Unmatched payments: 0
-Unmatched deliveries: 0
+Unmapped customers: 22
+Unmatched payments: 83
+Unmatched deliveries: 65
 Orders without items: 0
-Cancelled orders with successful payments: 0
-Delivered orders without delivery confirmation: 0
+Cancelled orders with successful payments: 840
+Delivered orders without delivery confirmation: 1787
 Invalid delivery dates: 0
 
 =================================================================
-SCHEMA VALIDATION: PASS
-DATA VALIDATION: PENDING - DATASET NOT FULLY LOADED
+STRUCTURAL AND INTEGRITY CHECKS: PASS
+BUSINESS RECONCILIATION: REVIEW REQUIRED
 =================================================================
