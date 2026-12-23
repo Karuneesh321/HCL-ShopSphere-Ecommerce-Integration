@@ -1,0 +1,620 @@
+{
+  "duplicates": [],
+  "invalid_references": [],
+  "financial_mismatches": [],
+  "payment_exceptions": [
+    {
+      "record_id": "PAY000432",
+      "order_reference": "WEB000432",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY000757",
+      "order_reference": "WEB000757",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY000789",
+      "order_reference": "WEB000789",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY001344",
+      "order_reference": "WEB001344",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY002041",
+      "order_reference": "WEB002041",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY002272",
+      "order_reference": "WEB002272",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY002448",
+      "order_reference": "WEB002448",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY003009",
+      "order_reference": "WEB003009",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY003162",
+      "order_reference": "WEB003162",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY004112",
+      "order_reference": "WEB004112",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY004332",
+      "order_reference": "WEB004332",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY004456",
+      "order_reference": "WEB004456",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY004831",
+      "order_reference": "WEB004831",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY005109",
+      "order_reference": "MOB000109",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY005120",
+      "order_reference": "MOB000120",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY005189",
+      "order_reference": "MOB000189",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY005291",
+      "order_reference": "MOB000291",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY005354",
+      "order_reference": "MOB000354",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY005615",
+      "order_reference": "MOB000615",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY005882",
+      "order_reference": "MOB000882",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY005890",
+      "order_reference": "MOB000890",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY005946",
+      "order_reference": "MOB000946",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY006192",
+      "order_reference": "MOB001192",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY006287",
+      "order_reference": "MOB001287",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY006381",
+      "order_reference": "MOB001381",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY006996",
+      "order_reference": "MOB001996",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY007150",
+      "order_reference": "MOB002150",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY007457",
+      "order_reference": "MOB002457",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY007664",
+      "order_reference": "MOB002664",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY007969",
+      "order_reference": "MOB002969",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY007977",
+      "order_reference": "MOB002977",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY008001",
+      "order_reference": "MOB003001",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY008094",
+      "order_reference": "MOB003094",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY008177",
+      "order_reference": "MOB003177",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY008398",
+      "order_reference": "MOB003398",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY008601",
+      "order_reference": "MOB003601",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY008678",
+      "order_reference": "MOB003678",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY008854",
+      "order_reference": "MOB003854",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAY008862",
+      "order_reference": "MOB003862",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0001",
+      "order_reference": "UNKNOWN0001",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0002",
+      "order_reference": "UNKNOWN0002",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0003",
+      "order_reference": "UNKNOWN0003",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0004",
+      "order_reference": "UNKNOWN0004",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0005",
+      "order_reference": "UNKNOWN0005",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0006",
+      "order_reference": "UNKNOWN0006",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0007",
+      "order_reference": "UNKNOWN0007",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0008",
+      "order_reference": "UNKNOWN0008",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0009",
+      "order_reference": "UNKNOWN0009",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0010",
+      "order_reference": "UNKNOWN0010",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0011",
+      "order_reference": "UNKNOWN0011",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0012",
+      "order_reference": "UNKNOWN0012",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0013",
+      "order_reference": "UNKNOWN0013",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0014",
+      "order_reference": "UNKNOWN0014",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0015",
+      "order_reference": "UNKNOWN0015",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0016",
+      "order_reference": "UNKNOWN0016",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0017",
+      "order_reference": "UNKNOWN0017",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0018",
+      "order_reference": "UNKNOWN0018",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0019",
+      "order_reference": "UNKNOWN0019",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0020",
+      "order_reference": "UNKNOWN0020",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0021",
+      "order_reference": "UNKNOWN0021",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0022",
+      "order_reference": "UNKNOWN0022",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0023",
+      "order_reference": "UNKNOWN0023",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0024",
+      "order_reference": "UNKNOWN0024",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0025",
+      "order_reference": "UNKNOWN0025",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0026",
+      "order_reference": "UNKNOWN0026",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0027",
+      "order_reference": "UNKNOWN0027",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0028",
+      "order_reference": "UNKNOWN0028",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0029",
+      "order_reference": "UNKNOWN0029",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "PAYX0030",
+      "order_reference": "UNKNOWN0030",
+      "reason": "NO_MATCH"
+    }
+  ],
+  "delivery_exceptions": [
+    {
+      "record_id": "DEL000757",
+      "order_reference": "WEB000757",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL000789",
+      "order_reference": "WEB000789",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL002041",
+      "order_reference": "WEB002041",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL002448",
+      "order_reference": "WEB002448",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL003009",
+      "order_reference": "WEB003009",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL003162",
+      "order_reference": "WEB003162",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL004112",
+      "order_reference": "WEB004112",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL004332",
+      "order_reference": "WEB004332",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL004456",
+      "order_reference": "WEB004456",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL004831",
+      "order_reference": "WEB004831",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL005109",
+      "order_reference": "MOB000109",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL005120",
+      "order_reference": "MOB000120",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL005189",
+      "order_reference": "MOB000189",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL005291",
+      "order_reference": "MOB000291",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL005615",
+      "order_reference": "MOB000615",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL005890",
+      "order_reference": "MOB000890",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL005946",
+      "order_reference": "MOB000946",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL006192",
+      "order_reference": "MOB001192",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL006287",
+      "order_reference": "MOB001287",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL006381",
+      "order_reference": "MOB001381",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL006996",
+      "order_reference": "MOB001996",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL007150",
+      "order_reference": "MOB002150",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL007457",
+      "order_reference": "MOB002457",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL007664",
+      "order_reference": "MOB002664",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL007969",
+      "order_reference": "MOB002969",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL007977",
+      "order_reference": "MOB002977",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL008001",
+      "order_reference": "MOB003001",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL008177",
+      "order_reference": "MOB003177",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL008398",
+      "order_reference": "MOB003398",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL008601",
+      "order_reference": "MOB003601",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL008678",
+      "order_reference": "MOB003678",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL008854",
+      "order_reference": "MOB003854",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DEL008862",
+      "order_reference": "MOB003862",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DELX0001",
+      "order_reference": "UNKNOWN0001",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DELX0002",
+      "order_reference": "UNKNOWN0002",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DELX0003",
+      "order_reference": "UNKNOWN0003",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DELX0004",
+      "order_reference": "UNKNOWN0004",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DELX0005",
+      "order_reference": "UNKNOWN0005",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DELX0006",
+      "order_reference": "UNKNOWN0006",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DELX0007",
+      "order_reference": "UNKNOWN0007",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DELX0008",
+      "order_reference": "UNKNOWN0008",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DELX0009",
+      "order_reference": "UNKNOWN0009",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DELX0010",
+      "order_reference": "UNKNOWN0010",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DELX0011",
+      "order_reference": "UNKNOWN0011",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DELX0012",
+      "order_reference": "UNKNOWN0012",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DELX0013",
+      "order_reference": "UNKNOWN0013",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DELX0014",
+      "order_reference": "UNKNOWN0014",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DELX0015",
+      "order_reference": "UNKNOWN0015",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DELX0016",
+      "order_reference": "UNKNOWN0016",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DELX0017",
+      "order_reference": "UNKNOWN0017",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DELX0018",
+      "order_reference": "UNKNOWN0018",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DELX0019",
+      "order_reference": "UNKNOWN0019",
+      "reason": "NO_MATCH"
+    },
+    {
+      "record_id": "DELX0020",
+      "order_reference": "UNKNOWN0020",
+      "reason": "NO_MATCH"
+    }
+  ],
+  "missing_values": []
+}
