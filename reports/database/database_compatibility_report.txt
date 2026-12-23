@@ -2,7 +2,7 @@
 
 ===== DATE VALIDATION =====
 customers.registration_date: 0 | PASS
-unified_orders.order_date: 15 | FAIL
+unified_orders.order_date: 0 | PASS
 payments.payment_date: 0 | PASS
 deliveries.dispatch_date: 0 | PASS
 deliveries.delivery_date: 0 | PASS
@@ -11,8 +11,8 @@ deliveries.delivery_date: 0 | PASS
 Invalid product prices: 0 | PASS
 Invalid stock quantities: 0 | PASS
 Invalid payment amounts: 0 | PASS
-Invalid order unit prices: 12 | FAIL
-Invalid order amounts: 1081 | FAIL
+Invalid order unit prices: 0 | PASS
+Invalid order amounts: 0 | PASS
 
 ===== FIELD LENGTH VALIDATION =====
 customers.customer_id: 0 | PASS
@@ -40,6 +40,6 @@ deliveries.courier_partner: 0 | PASS
 deliveries.delivery_status: 0 | PASS
 
 ===== FINAL SUMMARY =====
-Failed compatibility checks: 3
-Failed checks: ['unified_orders.order_date', 'Invalid order unit prices', 'Invalid order amounts']
-RESULT: FAIL
+Failed compatibility checks: 0
+Failed checks: []
+RESULT: PASS

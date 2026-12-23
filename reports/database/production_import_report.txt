@@ -1,0 +1,11 @@
+=================================================================
+SHOPSPHERE - AUTOMATED DATABASE IMPORT
+=================================================================
+Mode     : PRODUCTION
+Database : ShopSphere_Ecommerce_DB
+Source   : /Users/nandithagn/Desktop/HCLHackathon Preparation/Day_03_Ecommerce_Data_Integration/HCL-ShopSphere-Ecommerce-Integration/data/staging
+-----------------------------------------------------------------
+[OK] Customers processed : 1000
+[OK] Products processed  : 200
+ERROR: Unknown product: PROD999
+IMPORT FAILED - UNCOMMITTED CHANGES ROLLED BACK

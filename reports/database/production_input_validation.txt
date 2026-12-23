@@ -1,0 +1,81 @@
+===== DATASET STRUCTURAL VALIDATION =====
+
+--- CUSTOMERS ---
+Record count: 1000 | PASS
+Missing required columns: 0 | PASS
+Missing columns: set()
+Additional columns: set()
+Duplicate primary keys: 0 | PASS
+Blank primary keys: 0 | PASS
+
+--- PRODUCTS ---
+Record count: 200 | PASS
+Missing required columns: 0 | PASS
+Missing columns: set()
+Additional columns: set()
+Duplicate primary keys: 0 | PASS
+Blank primary keys: 0 | PASS
+
+--- UNIFIED_ORDERS ---
+Record count: 8957 | PASS
+Missing required columns: 0 | PASS
+Missing columns: set()
+Additional columns: {'customer_mapping_status', 'product_mapping_status'}
+Duplicate primary keys: 0 | PASS
+Blank primary keys: 0 | PASS
+
+--- PAYMENTS ---
+Record count: 8482 | PASS
+Missing required columns: 0 | PASS
+Missing columns: set()
+Additional columns: set()
+Duplicate primary keys: 0 | PASS
+Blank primary keys: 0 | PASS
+
+--- DELIVERIES ---
+Record count: 7652 | PASS
+Missing required columns: 0 | PASS
+Missing columns: set()
+Additional columns: set()
+Duplicate primary keys: 0 | PASS
+Blank primary keys: 0 | PASS
+
+===== REFERENTIAL VALIDATION =====
+Unmapped customer orders (warning): 10
+Invalid customer references: 12 | FAIL
+Invalid product references: 15 | FAIL
+Duplicate source order keys: 0 | PASS
+Source distribution: {'WEBSITE': 4986, 'MOBILE': 3971}
+
+===== FINANCIAL VALIDATION =====
+Invalid quantities: 0 | PASS
+Negative unit prices: 0 | PASS
+Invalid numeric records: 0 | PASS
+Order amount mismatches: 0 | PASS
+Total order value: INR 613,558,999.82
+
+===== STATUS VALIDATION =====
+unified_orders {'SHIPPED': 1385, 'DELIVERED': 3536, 'PLACED': 871, 'CANCELLED': 1083, 'CONFIRMED': 1418, 'RETURNED': 664}
+Unsupported order_status: 0 | PASS
+payments {'SUCCESS': 7208, 'PENDING': 647, 'REFUNDED': 311, 'FAILED': 316}
+Unsupported payment_status: 0 | PASS
+deliveries {'DISPATCHED': 964, 'DELIVERED': 4388, 'RETURNED': 523, 'IN_TRANSIT': 1183, 'PENDING': 594}
+Unsupported delivery_status: 0 | PASS
+
+===== PAYMENT AND DELIVERY MAPPING =====
+
+PAYMENTS
+Matched references: 8413
+Unmatched references (warning): 69
+Ambiguous references (warning): 0
+
+DELIVERIES
+Matched references: 7599
+Unmatched references (warning): 53
+Ambiguous references (warning): 0
+
+===== FINAL VALIDATION SUMMARY =====
+Total input records: 26291
+Blocking failures: 2
+Failed checks: ['Invalid customer references', 'Invalid product references']
+RESULT: FAIL
