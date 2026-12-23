@@ -1,0 +1,436 @@
+{
+  "project": "ShopSphere E-Commerce Data Integration Platform",
+  "author": "Karunesh Pandey",
+  "role": "Data Integration Engineer | BI & QA Engineer",
+  "overall_status": "PASS",
+  "check_count": 51,
+  "passed_checks": 51,
+  "failed_checks": 0,
+  "record_counts": {
+    "customers": 1000,
+    "products": 200,
+    "website_orders": 4986,
+    "mobile_orders": 3971,
+    "payments": 8482,
+    "deliveries": 7652,
+    "accepted_orders": 8942,
+    "quarantined_orders": 15
+  },
+  "checks": [
+    {
+      "check_id": "row_count.customers",
+      "category": "record_count",
+      "status": "PASS",
+      "expected": 1000,
+      "actual": 1000,
+      "details": ""
+    },
+    {
+      "check_id": "row_count.products",
+      "category": "record_count",
+      "status": "PASS",
+      "expected": 200,
+      "actual": 200,
+      "details": ""
+    },
+    {
+      "check_id": "row_count.website_orders",
+      "category": "record_count",
+      "status": "PASS",
+      "expected": 4986,
+      "actual": 4986,
+      "details": ""
+    },
+    {
+      "check_id": "row_count.mobile_orders",
+      "category": "record_count",
+      "status": "PASS",
+      "expected": 3971,
+      "actual": 3971,
+      "details": ""
+    },
+    {
+      "check_id": "row_count.accepted_orders",
+      "category": "record_count",
+      "status": "PASS",
+      "expected": 8942,
+      "actual": 8942,
+      "details": ""
+    },
+    {
+      "check_id": "row_count.quarantined_orders",
+      "category": "record_count",
+      "status": "PASS",
+      "expected": 15,
+      "actual": 15,
+      "details": ""
+    },
+    {
+      "check_id": "columns.customers",
+      "category": "schema",
+      "status": "PASS",
+      "expected": "required columns present",
+      "actual": "all present",
+      "details": ""
+    },
+    {
+      "check_id": "required_values.customers",
+      "category": "missing_values",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "unique_id.customers",
+      "category": "duplicates",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "columns.products",
+      "category": "schema",
+      "status": "PASS",
+      "expected": "required columns present",
+      "actual": "all present",
+      "details": ""
+    },
+    {
+      "check_id": "required_values.products",
+      "category": "missing_values",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "unique_id.products",
+      "category": "duplicates",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "columns.website_orders",
+      "category": "schema",
+      "status": "PASS",
+      "expected": "required columns present",
+      "actual": "all present",
+      "details": ""
+    },
+    {
+      "check_id": "required_values.website_orders",
+      "category": "missing_values",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "unique_id.website_orders",
+      "category": "duplicates",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "columns.mobile_orders",
+      "category": "schema",
+      "status": "PASS",
+      "expected": "required columns present",
+      "actual": "all present",
+      "details": ""
+    },
+    {
+      "check_id": "required_values.mobile_orders",
+      "category": "missing_values",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "unique_id.mobile_orders",
+      "category": "duplicates",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "columns.payments",
+      "category": "schema",
+      "status": "PASS",
+      "expected": "required columns present",
+      "actual": "all present",
+      "details": ""
+    },
+    {
+      "check_id": "required_values.payments",
+      "category": "missing_values",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "unique_id.payments",
+      "category": "duplicates",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "columns.deliveries",
+      "category": "schema",
+      "status": "PASS",
+      "expected": "required columns present",
+      "actual": "all present",
+      "details": ""
+    },
+    {
+      "check_id": "required_values.deliveries",
+      "category": "missing_values",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "unique_id.deliveries",
+      "category": "duplicates",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "columns.accepted_orders",
+      "category": "schema",
+      "status": "PASS",
+      "expected": "required columns present",
+      "actual": "all present",
+      "details": ""
+    },
+    {
+      "check_id": "required_values.accepted_orders",
+      "category": "missing_values",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "unique_id.accepted_orders",
+      "category": "duplicates",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "columns.quarantined_orders",
+      "category": "schema",
+      "status": "PASS",
+      "expected": "required columns present",
+      "actual": "all present",
+      "details": ""
+    },
+    {
+      "check_id": "required_values.quarantined_orders",
+      "category": "missing_values",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "unique_id.quarantined_orders",
+      "category": "duplicates",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "references.accepted_products",
+      "category": "referential_integrity",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "references.accepted_customers",
+      "category": "referential_integrity",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "mapping.unresolved_customers",
+      "category": "mapping",
+      "status": "PASS",
+      "expected": 22,
+      "actual": 22,
+      "details": "All unresolved IDs must be blank and status UNMAPPED_CUSTOMER."
+    },
+    {
+      "check_id": "reconciliation.accepted_plus_quarantined",
+      "category": "reconciliation",
+      "status": "PASS",
+      "expected": 8957,
+      "actual": 8957,
+      "details": ""
+    },
+    {
+      "check_id": "reconciliation.accepted_quarantine_disjoint",
+      "category": "reconciliation",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "quarantine.reasons",
+      "category": "quarantine",
+      "status": "PASS",
+      "expected": 15,
+      "actual": 15,
+      "details": ""
+    },
+    {
+      "check_id": "orders.canonical_unique_across_outputs",
+      "category": "duplicates",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "orders.source_key_unique_across_outputs",
+      "category": "duplicates",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "reconciliation.source_keys",
+      "category": "reconciliation",
+      "status": "PASS",
+      "expected": {
+        "missing": 0,
+        "unexpected": 0
+      },
+      "actual": {
+        "missing": 0,
+        "unexpected": 0
+      },
+      "details": ""
+    },
+    {
+      "check_id": "mapping.source_contract",
+      "category": "mapping",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "quarantine.invalid_product_reason",
+      "category": "quarantine",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "references.payments_orders",
+      "category": "reference_resolution",
+      "status": "WARN",
+      "expected": "resolved or explicitly reported",
+      "actual": 69,
+      "details": "Unmatched references are reported as exceptions; their presence is not treated as a business failure."
+    },
+    {
+      "check_id": "references.deliveries_orders",
+      "category": "reference_resolution",
+      "status": "WARN",
+      "expected": "resolved or explicitly reported",
+      "actual": 53,
+      "details": "Unmatched references are reported as exceptions; their presence is not treated as a business failure."
+    },
+    {
+      "check_id": "unique_order_reference.payments",
+      "category": "duplicates",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "unique_order_reference.deliveries",
+      "category": "duplicates",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": ""
+    },
+    {
+      "check_id": "financial.amount.accepted_orders",
+      "category": "financial",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": "Decimal comparison rounded to two currency decimals."
+    },
+    {
+      "check_id": "financial.amount.quarantined_orders",
+      "category": "financial",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": "Decimal comparison rounded to two currency decimals."
+    },
+    {
+      "check_id": "numeric.products",
+      "category": "numeric",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": "Invalid quantity/price row count; source values were not changed."
+    },
+    {
+      "check_id": "numeric.website_orders",
+      "category": "numeric",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": "Invalid quantity/price row count; source values were not changed."
+    },
+    {
+      "check_id": "numeric.mobile_orders",
+      "category": "numeric",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": "Invalid quantity/price row count; source values were not changed."
+    },
+    {
+      "check_id": "numeric.payments",
+      "category": "numeric",
+      "status": "PASS",
+      "expected": 0,
+      "actual": 0,
+      "details": "Invalid quantity/price row count; source values were not changed."
+    }
+  ],
+  "privacy_note": "Customer email addresses and phone numbers are not included in QA reports."
+}
