@@ -152,3 +152,39 @@ the current single-product-line source contract.
 
 Evidence:
 [Duplicate-Safe Import](../evidence/database/16_duplicate_safe_import.png)
+
+## 13. Incremental Loading Testing
+
+Objective: Verify new record insertion and existing
+record updates without duplicate creation.
+
+Incremental fixtures:
+tests/fixtures/incremental/
+
+| Table | Before | After | New Records |
+|---|---:|---:|---:|
+| Customers | 3 | 4 | 1 |
+| Products | 3 | 4 | 1 |
+| Orders | 5 | 6 | 1 |
+| Order Items | 5 | 6 | 1 |
+| Payments | 5 | 6 | 1 |
+| Deliveries | 3 | 4 | 1 |
+| Total | 24 | 30 | 6 |
+
+Additional Results:
+
+- Database record growth: 25%.
+- Duplicate source orders: 0.
+- New order amount: INR 6000.
+- Existing order ORD-TEST005 updated to CONFIRMED.
+- Original synthetic fixture files preserved.
+
+Result: PASS
+
+The test demonstrates cumulative dataset ingestion
+with new records and existing record updates.
+
+Evidence:
+
+- [Incremental Loading](../evidence/database/17_incremental_loading.png)
+- [Incremental Validation](../evidence/database/18_incremental_validation.png)
